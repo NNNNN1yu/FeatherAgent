@@ -1,0 +1,11 @@
+# Core LangGraph / LangChain dependencies
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-anthropic>=0.3.0
+
+# For loading environment variables
+python-dotenv>=1.0.0
+
+# Optional: for visualizing the graph in Jupyter notebooks
+# Pillow>=10.0.0
